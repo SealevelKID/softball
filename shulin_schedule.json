@@ -743,7 +743,7 @@
     "home_team": "超越",
     "status": "normal",
     "note": null,
-    "daily_note": "10/17 更動"
+    "daily_note": "10/17更動"
   },
   {
     "date": "2026-11-22",
@@ -825,7 +825,7 @@
     "home_team": "超越",
     "status": "normal",
     "note": null,
-    "daily_note": "10/17 更動"
+    "daily_note": "10/17更動"
   },
   {
     "date": "2026-11-29",
@@ -907,7 +907,7 @@
     "home_team": "北大歷史",
     "status": "normal",
     "note": null,
-    "daily_note": "10/17 更動"
+    "daily_note": "10/17更動"
   },
   {
     "date": "2026-12-06",
@@ -1070,7 +1070,7 @@
     "home_team": "銓家消防",
     "status": "normal",
     "note": null,
-    "daily_note": "10/17 更動"
+    "daily_note": "10/17更動"
   },
   {
     "date": "2026-12-20",
@@ -1290,18 +1290,18 @@
   },
   {
     "date": "2027-01-24",
-    "location": "樹林C",
     "time": "08:00",
+    "location": "C場地",
     "away_team": "可樂",
     "home_team": "蛇王",
     "status": "normal",
     "note": null,
-    "daily_note": "10/17 更動"
+    "daily_note": "10/18更動"
   },
   {
     "date": "2027-01-24",
-    "location": "樹林C",
     "time": "08:55",
+    "location": "C場地",
     "away_team": "諾菲爾",
     "home_team": "可樂",
     "status": "normal",
@@ -1309,8 +1309,8 @@
   },
   {
     "date": "2027-01-24",
-    "location": "樹林C",
     "time": "09:50",
+    "location": "C場地",
     "away_team": "蛇王",
     "home_team": "諾菲爾",
     "status": "normal",
@@ -1318,37 +1318,55 @@
   },
   {
     "date": "2027-01-24",
-    "location": "樹林C",
     "time": "10:45",
-    "away_team": "北大歷史",
-    "home_team": "Holiday",
+    "location": "C場地",
+    "away_team": "頂埔永福岩",
+    "home_team": "AG",
     "status": "normal",
     "note": null
   },
   {
     "date": "2027-01-24",
-    "location": "樹林C",
     "time": "11:40",
-    "away_team": "MCU",
-    "home_team": "北大歷史",
+    "location": "C場地",
+    "away_team": "里安診所",
+    "home_team": "頂埔永福岩",
     "status": "normal",
     "note": null
   },
   {
     "date": "2027-01-24",
-    "location": "樹林C",
     "time": "12:35",
-    "away_team": "Holiday",
-    "home_team": "裕翔C",
+    "location": "C場地",
+    "away_team": "AG",
+    "home_team": "里安診所",
     "status": "normal",
     "note": null
   },
   {
     "date": "2027-01-24",
-    "location": "樹林C",
     "time": "13:30",
-    "away_team": "裕翔C",
-    "home_team": "MCU",
+    "location": "C場地",
+    "away_team": "擎睿生醫",
+    "home_team": "班超",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2027-01-24",
+    "time": "14:25",
+    "location": "C場地",
+    "away_team": "班超",
+    "home_team": "新北地政LS",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2027-01-24",
+    "time": "15:20",
+    "location": "C場地",
+    "away_team": "新北地政LS",
+    "home_team": "擎睿生醫",
     "status": "normal",
     "note": null
   },
@@ -1360,7 +1378,7 @@
     "home_team": "裕翔B",
     "status": "normal",
     "note": null,
-    "daily_note": "10/17 更動"
+    "daily_note": "10/17更動"
   },
   {
     "date": "2027-01-31",
@@ -1419,83 +1437,66 @@
   {
     "date": "2027-02-14",
     "time": "08:00",
-    "location": "樹林C",
+    "location": "C場地",
     "away_team": "凱盛傢俱",
     "home_team": "溪仔邊",
     "status": "normal",
-    "note": ""
+    "note": null,
+    "daily_note": "10/18更動"
   },
   {
     "date": "2027-02-14",
     "time": "08:55",
-    "location": "樹林C",
+    "location": "C場地",
     "away_team": "諾菲爾",
     "home_team": "凱盛傢俱",
     "status": "normal",
-    "note": ""
+    "note": null
   },
   {
     "date": "2027-02-14",
     "time": "09:50",
-    "location": "樹林C",
+    "location": "C場地",
     "away_team": "溪仔邊",
     "home_team": "諾菲爾",
     "status": "normal",
-    "note": ""
+    "note": null
   },
   {
     "date": "2027-02-14",
     "time": "10:45",
-    "location": "樹林C",
-    "away_team": "頂埔永福岩",
-    "home_team": "AG",
+    "location": "C場地",
+    "away_team": "北大歷史",
+    "home_team": "Holiday",
     "status": "normal",
-    "note": ""
+    "note": null
   },
   {
     "date": "2027-02-14",
     "time": "11:40",
-    "location": "樹林C",
-    "away_team": "里安診所",
-    "home_team": "頂埔永福岩",
+    "location": "C場地",
+    "away_team": "MCU",
+    "home_team": "北大歷史",
     "status": "normal",
-    "note": ""
+    "note": null
   },
   {
     "date": "2027-02-14",
     "time": "12:35",
-    "location": "樹林C",
-    "away_team": "AG",
-    "home_team": "里安診所",
+    "location": "C場地",
+    "away_team": "Holiday",
+    "home_team": "裕翔C",
     "status": "normal",
-    "note": ""
+    "note": null
   },
   {
     "date": "2027-02-14",
     "time": "13:30",
-    "location": "樹林C",
-    "away_team": "擎睿生醫",
-    "home_team": "班超",
+    "location": "C場地",
+    "away_team": "裕翔C",
+    "home_team": "MCU",
     "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2027-02-14",
-    "time": "14:25",
-    "location": "樹林C",
-    "away_team": "班超",
-    "home_team": "新北地政LS",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2027-02-14",
-    "time": "15:20",
-    "location": "樹林C",
-    "away_team": "新北地政LS",
-    "home_team": "擎睿生醫",
-    "status": "normal",
-    "note": ""
+    "note": null
   },
   {
     "date": "2027-02-21",
