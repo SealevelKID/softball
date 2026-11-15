@@ -1600,7 +1600,8 @@
     "home_team": "高林運動",
     "away_team": "兆曜光能",
     "status": "normal",
-    "note": null
+    "note": null,
+    "daily_note": "11/15更動"
   },
   {
     "date": "2026-11-08",
@@ -1706,7 +1707,7 @@
     "time": "13:30",
     "location": "新莊A",
     "home_team": "銘佳工程",
-    "away_team": "北方之鷹",
+    "away_team": "吉飛達",
     "status": "normal",
     "note": null
   },
@@ -1723,8 +1724,8 @@
     "date": "2026-11-08",
     "time": "14:25",
     "location": "新莊A",
-    "home_team": "北方之鷹",
-    "away_team": "蛇王 德洛伊浪",
+    "home_team": "吉飛達",
+    "away_team": "布瑞特",
     "status": "normal",
     "note": null
   },
@@ -1741,7 +1742,7 @@
     "date": "2026-11-08",
     "time": "15:20",
     "location": "新莊A",
-    "home_team": "蛇王 德洛伊浪",
+    "home_team": "布瑞特",
     "away_team": "銘佳工程",
     "status": "normal",
     "note": null
@@ -1759,26 +1760,27 @@
     "date": "2026-11-15",
     "time": "08:00",
     "location": "新莊A",
-    "home_team": "銘佳工程",
     "away_team": "雷進順機車行",
+    "home_team": "銘佳工程",
     "status": "normal",
-    "note": "8/30"
+    "note": null,
+    "daily_note": "11/15更動"
   },
   {
     "date": "2026-11-15",
     "time": "08:00",
     "location": "新莊B",
-    "home_team": "夯DEEP",
     "away_team": "精洲室內裝修B",
+    "home_team": "夯DEEP",
     "status": "normal",
-    "note": "7/19"
+    "note": null
   },
   {
     "date": "2026-11-15",
     "time": "08:55",
     "location": "新莊A",
-    "home_team": "雷進順機車行",
     "away_team": "銘佳工程",
+    "home_team": "雷進順機車行",
     "status": "normal",
     "note": null
   },
@@ -1786,8 +1788,8 @@
     "date": "2026-11-15",
     "time": "08:55",
     "location": "新莊B",
-    "home_team": "精洲室內裝修B",
     "away_team": "北科大EMBA",
+    "home_team": "精洲室內裝修B",
     "status": "normal",
     "note": null
   },
@@ -1795,17 +1797,17 @@
     "date": "2026-11-15",
     "time": "09:50",
     "location": "新莊A",
-    "home_team": "奴瓦里岸",
     "away_team": "黑狗",
+    "home_team": "奴瓦里岸",
     "status": "normal",
-    "note": "6/7"
+    "note": null
   },
   {
     "date": "2026-11-15",
     "time": "09:50",
     "location": "新莊B",
-    "home_team": "北科大EMBA",
     "away_team": "夯DEEP",
+    "home_team": "北科大EMBA",
     "status": "normal",
     "note": null
   },
@@ -1813,8 +1815,8 @@
     "date": "2026-11-15",
     "time": "10:45",
     "location": "新莊A",
+    "away_team": "中華電信白",
     "home_team": "黑狗",
-    "away_team": "中華電信 白",
     "status": "normal",
     "note": null
   },
@@ -1822,17 +1824,17 @@
     "date": "2026-11-15",
     "time": "10:45",
     "location": "新莊B",
-    "home_team": "爆癡",
     "away_team": "軾銓公寓",
+    "home_team": "爆癡",
     "status": "normal",
-    "note": "7/19"
+    "note": null
   },
   {
     "date": "2026-11-15",
     "time": "11:40",
     "location": "新莊A",
-    "home_team": "中華電信 白",
     "away_team": "奴瓦里岸",
+    "home_team": "中華電信白",
     "status": "normal",
     "note": null
   },
@@ -1840,8 +1842,17 @@
     "date": "2026-11-15",
     "time": "11:40",
     "location": "新莊B",
-    "home_team": "軾銓公寓",
     "away_team": "APC科技",
+    "home_team": "軾銓公寓",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-15",
+    "time": "12:35",
+    "location": "新莊A",
+    "away_team": "P MAN",
+    "home_team": "North鯊魚",
     "status": "normal",
     "note": null
   },
@@ -1849,8 +1860,8 @@
     "date": "2026-11-15",
     "time": "12:35",
     "location": "新莊B",
-    "home_team": "APC科技",
     "away_team": "爆癡",
+    "home_team": "APC科技",
     "status": "normal",
     "note": null
   },
@@ -1858,26 +1869,26 @@
     "date": "2026-11-15",
     "time": "13:30",
     "location": "新莊A",
-    "home_team": null,
-    "away_team": null,
+    "away_team": "獵狐",
+    "home_team": "P MAN",
     "status": "normal",
-    "note": "B組季後賽"
+    "note": null
   },
   {
     "date": "2026-11-15",
     "time": "13:30",
     "location": "新莊B",
-    "home_team": null,
-    "away_team": null,
+    "away_team": "新北地政",
+    "home_team": "艾格利森",
     "status": "normal",
-    "note": "B組季後賽"
+    "note": null
   },
   {
     "date": "2026-11-15",
     "time": "14:25",
     "location": "新莊A",
-    "home_team": "冠",
-    "away_team": "亞",
+    "away_team": "North鯊魚",
+    "home_team": "獵狐",
     "status": "normal",
     "note": null
   },
@@ -1885,10 +1896,28 @@
     "date": "2026-11-15",
     "time": "14:25",
     "location": "新莊B",
-    "home_team": "季",
-    "away_team": "殿",
+    "away_team": "鼎航貿易",
+    "home_team": "新北地政",
     "status": "normal",
     "note": null
+  },
+  {
+    "date": "2026-11-15",
+    "time": "15:20",
+    "location": "新莊B",
+    "away_team": "艾格利森",
+    "home_team": "鼎航貿易",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-15",
+    "time": "全天",
+    "location": "新莊A",
+    "away_team": null,
+    "home_team": null,
+    "status": "rain_backup",
+    "note": "........."
   },
   {
     "date": "2026-11-22",
