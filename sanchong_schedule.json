@@ -1278,7 +1278,7 @@
     "away_team": "三田土",
     "status": "normal",
     "note": null,
-    "daily_note": "8/17更動"
+    "daily_note": "11/15更動"
   },
   {
     "date": "2026-11-15",
@@ -1302,8 +1302,8 @@
     "date": "2026-11-15",
     "time": "08:55",
     "location": "三重B",
-    "home_team": "德興堆高機",
-    "away_team": "馬德烈",
+    "home_team": "馬德烈",
+    "away_team": "台客風",
     "status": "normal",
     "note": null
   },
@@ -1320,8 +1320,8 @@
     "date": "2026-11-15",
     "time": "09:50",
     "location": "三重B",
-    "home_team": "馬德烈",
-    "away_team": "台客風",
+    "home_team": "德興堆高機",
+    "away_team": "馬德烈",
     "status": "normal",
     "note": null
   },
