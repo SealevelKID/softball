@@ -2669,478 +2669,595 @@
   },
   {
     "date": "2026-11-01",
-    "location": "五股A",
     "time": "08:00",
-    "home_team": "H3QKmotel",
+    "location": "五股A",
     "away_team": "H7彙豐食品",
+    "home_team": "H3QKmotel",
+    "away_score": 5,
+    "home_score": 1,
     "status": "normal",
-    "note": ""
+    "note": null
   },
   {
     "date": "2026-11-01",
-    "location": "五股B",
     "time": "08:00",
-    "home_team": "K3金安",
+    "location": "五股B",
     "away_team": "K7TIGERS雷虎",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "08:00",
-    "home_team": "R組第二",
-    "away_team": "R組第三",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "08:55",
-    "home_team": "H5生特",
-    "away_team": "H3QKmotel",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "08:55",
-    "home_team": "K5四零四科技",
-    "away_team": "K3金安",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "08:55",
-    "home_team": "R組第一",
-    "away_team": "R組第四",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "09:50",
-    "home_team": "H7彙豐食品",
-    "away_team": "H5生特",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "09:50",
-    "home_team": "K7TIGERS雷虎",
-    "away_team": "K5四零四科技",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "09:50",
-    "home_team": "R組冠軍戰",
-    "away_team": "R組冠軍戰",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "10:45",
-    "home_team": "B3薇安科技",
-    "away_team": "B7雄聖石材",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "10:45",
-    "home_team": "C3豐泰餐椅",
-    "away_team": "C6Falcons",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "10:45",
-    "home_team": "R組季軍戰",
-    "away_team": "R組季軍戰",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "11:40",
-    "home_team": "B5搖滾鯉魚",
-    "away_team": "B3薇安科技",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "11:40",
-    "home_team": "C9銓家消防",
-    "away_team": "C3豐泰餐椅",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "11:40",
-    "home_team": "S組第二",
-    "away_team": "S組第三",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "12:35",
-    "home_team": "B7雄聖石材",
-    "away_team": "B5搖滾鯉魚",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "12:35",
-    "home_team": "C6Falcons",
-    "away_team": "C9銓家消防",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "12:35",
-    "home_team": "S組第一",
-    "away_team": "S組第四",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "13:30",
-    "home_team": "B4東陽",
-    "away_team": "B9康德科技",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "13:30",
-    "home_team": "F4鮮乳坊",
-    "away_team": "F7馬里斯",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "13:30",
-    "home_team": "S組冠軍戰",
-    "away_team": "S組冠軍戰",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "14:25",
-    "home_team": "B9康德科技",
-    "away_team": "B2長生堂",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "14:25",
-    "home_team": "F7馬里斯",
-    "away_team": "F1維德骨科",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股C",
-    "time": "14:25",
-    "home_team": "S組季軍戰",
-    "away_team": "S組季軍戰",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股A",
-    "time": "15:20",
-    "home_team": "B2長生堂",
-    "away_team": "B4東陽",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-01",
-    "location": "五股B",
-    "time": "15:20",
-    "home_team": "F1維德骨科",
-    "away_team": "F4鮮乳坊",
-    "status": "normal",
-    "note": ""
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "08:00",
-    "home_team": "C5Braves",
-    "away_team": "C4魔人普烏",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "08:00",
-    "home_team": "A3Despacito",
-    "away_team": "A4玉龍壇",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股C",
-    "time": "08:00",
-    "home_team": "D2馬德烈",
-    "away_team": "D1原樂音響",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "08:55",
-    "home_team": "C4魔人普烏",
-    "away_team": "C6Falcons",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "08:55",
-    "home_team": "A8東大輪胎",
-    "away_team": "A3Despacito",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股C",
-    "time": "08:55",
-    "home_team": "D1原樂音響",
-    "away_team": "D3振發",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "09:50",
-    "home_team": "C6Falcons",
-    "away_team": "C5Braves",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "09:50",
-    "home_team": "A4玉龍壇",
-    "away_team": "A8東大輪胎",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股C",
-    "time": "09:50",
-    "home_team": "D3振發",
-    "away_team": "D2馬德烈",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "10:45",
-    "home_team": "J3迅龍",
-    "away_team": "J7東弋",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "10:45",
-    "home_team": "C2迪桃",
-    "away_team": "C1五股慢壘",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股C",
-    "time": "10:45",
-    "home_team": "K2白鷺鷥",
-    "away_team": "K1Hooters",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "11:40",
-    "home_team": "J5HIT",
-    "away_team": "J3迅龍",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "11:40",
-    "home_team": "C3豐泰餐椅",
-    "away_team": "C2迪桃",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股C",
-    "time": "11:40",
-    "home_team": "K1Hooters",
-    "away_team": "K3金安",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "12:35",
-    "home_team": "J7東弋",
-    "away_team": "J5HIT",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "12:35",
-    "home_team": "C1五股慢壘",
-    "away_team": "C3豐泰餐椅",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股C",
-    "time": "12:35",
     "home_team": "K3金安",
-    "away_team": "K2白鷺鷥",
+    "away_score": 10,
+    "home_score": 9,
     "status": "normal",
     "note": null
   },
   {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "13:30",
-    "home_team": "J8永岳",
-    "away_team": "J3迅龍",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "13:30",
-    "home_team": "D7佳世達",
-    "away_team": "D9友尚",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
+    "date": "2026-11-01",
+    "time": "08:00",
     "location": "五股C",
-    "time": "13:30",
+    "away_team": "S6鉅登",
+    "home_team": "S3卡溜就好",
+    "away_score": 11,
+    "home_score": 11,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "08:55",
+    "location": "五股A",
+    "away_team": "H3QKmotel",
+    "home_team": "H5生特",
+    "away_score": 10,
+    "home_score": 0,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "08:55",
+    "location": "五股B",
+    "away_team": "K3金安",
     "home_team": "K5四零四科技",
-    "away_team": "K4威峰營造",
+    "away_score": 7,
+    "home_score": 2,
     "status": "normal",
     "note": null
   },
   {
-    "date": "2026-11-08",
-    "location": "五股A",
-    "time": "14:25",
-    "home_team": "J3迅龍",
-    "away_team": "J4新板獅子會",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股B",
-    "time": "14:25",
-    "home_team": "D8吉鴻",
-    "away_team": "D7佳世達",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
+    "date": "2026-11-01",
+    "time": "08:55",
     "location": "五股C",
-    "time": "14:25",
-    "home_team": "K4威峰營造",
-    "away_team": "K6燕聲52ers",
+    "away_team": "S3卡溜就好",
+    "home_team": "S9良助工程",
+    "away_score": 16,
+    "home_score": 0,
     "status": "normal",
     "note": null
   },
   {
-    "date": "2026-11-08",
+    "date": "2026-11-01",
+    "time": "09:50",
     "location": "五股A",
-    "time": "15:20",
-    "home_team": "J4新板獅子會",
-    "away_team": "J8永岳",
+    "away_team": "H5生特",
+    "home_team": "H7彙豐食品",
+    "away_score": 4,
+    "home_score": 4,
     "status": "normal",
     "note": null
   },
   {
-    "date": "2026-11-08",
+    "date": "2026-11-01",
+    "time": "09:50",
     "location": "五股B",
-    "time": "15:20",
-    "home_team": "D9友尚",
-    "away_team": "D8吉鴻",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-08",
-    "location": "五股C",
-    "time": "15:20",
-    "home_team": "K6燕聲52ers",
     "away_team": "K5四零四科技",
+    "home_team": "K7TIGERS雷虎",
+    "away_score": 2,
+    "home_score": 12,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "09:50",
+    "location": "五股C",
+    "away_team": "S9良助工程",
+    "home_team": "S6鉅登",
+    "away_score": 13,
+    "home_score": 7,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "10:45",
+    "location": "五股A",
+    "away_team": "B7雄聖石材",
+    "home_team": "B3薇安科技",
+    "away_score": 8,
+    "home_score": 1,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "10:45",
+    "location": "五股B",
+    "away_team": "C6Falcons",
+    "home_team": "C3豐泰餐椅",
+    "away_score": 15,
+    "home_score": 4,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "10:45",
+    "location": "五股C",
+    "away_team": "S5聯辰藍鷹",
+    "home_team": "S8Wahaha",
+    "away_score": 24,
+    "home_score": 6,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "11:40",
+    "location": "五股A",
+    "away_team": "B3薇安科技",
+    "home_team": "B5搖滾鯉魚",
+    "away_score": 5,
+    "home_score": 2,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "11:40",
+    "location": "五股B",
+    "away_team": "C3豐泰餐椅",
+    "home_team": "C9銓家消防",
+    "away_score": 3,
+    "home_score": 8,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "11:40",
+    "location": "五股C",
+    "away_team": "S2Big Foot",
+    "home_team": "S5聯辰藍鷹",
+    "away_score": 11,
+    "home_score": 9,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "12:35",
+    "location": "五股A",
+    "away_team": "B5搖滾鯉魚",
+    "home_team": "B7雄聖石材",
+    "away_score": 14,
+    "home_score": 6,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "12:35",
+    "location": "五股B",
+    "away_team": "C9銓家消防",
+    "home_team": "C6Falcons",
+    "away_score": 12,
+    "home_score": 10,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "12:35",
+    "location": "五股C",
+    "away_team": "S8Wahaha",
+    "home_team": "S2Big Foot",
+    "away_score": 4,
+    "home_score": 13,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "13:30",
+    "location": "五股A",
+    "away_team": "B9康德科技",
+    "home_team": "B4東陽",
+    "away_score": 12,
+    "home_score": 3,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "13:30",
+    "location": "五股B",
+    "away_team": "F7馬里斯",
+    "home_team": "F4鮮乳坊",
+    "away_score": 4,
+    "home_score": 7,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "13:30",
+    "location": "五股C",
+    "away_team": "S1雷進順機車行",
+    "home_team": "S4三民會館",
+    "away_score": 6,
+    "home_score": 13,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "14:25",
+    "location": "五股A",
+    "away_team": "B2長生堂",
+    "home_team": "B9康德科技",
+    "away_score": 1,
+    "home_score": 5,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "14:25",
+    "location": "五股B",
+    "away_team": "F1維德骨科",
+    "home_team": "F7馬里斯",
+    "away_score": 12,
+    "home_score": 3,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "14:25",
+    "location": "五股C",
+    "away_team": "S7蘆洲慢壘",
+    "home_team": "S1雷進順機車行",
+    "away_score": 11,
+    "home_score": 14,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "15:20",
+    "location": "五股A",
+    "away_team": "B4東陽",
+    "home_team": "B2長生堂",
+    "away_score": 6,
+    "home_score": 8,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "15:20",
+    "location": "五股B",
+    "away_team": "F4鮮乳坊",
+    "home_team": "F1維德骨科",
+    "away_score": 6,
+    "home_score": 7,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-01",
+    "time": "15:20",
+    "location": "五股C",
+    "away_team": "S4三民會館",
+    "home_team": "S7蘆洲慢壘",
+    "away_score": 13,
+    "home_score": 6,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "08:00",
+    "location": "五股A",
+    "away_team": "C4魔人普鳥",
+    "away_score": 8,
+    "home_score": 10,
+    "home_team": "C5Braves",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "08:00",
+    "location": "五股B",
+    "away_team": "A4玉龍壇",
+    "away_score": 15,
+    "home_score": 1,
+    "home_team": "A3Despacito",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "08:00",
+    "location": "五股C",
+    "away_team": "D1原樂音響",
+    "away_score": 2,
+    "home_score": 7,
+    "home_team": "D2馬德烈",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "08:55",
+    "location": "五股A",
+    "away_team": "C6Falcons",
+    "away_score": 14,
+    "home_score": 3,
+    "home_team": "C4魔人普鳥",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "08:55",
+    "location": "五股B",
+    "away_team": "A3Despacito",
+    "away_score": 11,
+    "home_score": 5,
+    "home_team": "A8東大輪胎",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "08:55",
+    "location": "五股C",
+    "away_team": "D3振發",
+    "away_score": 4,
+    "home_score": 5,
+    "home_team": "D1原樂音響",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "09:50",
+    "location": "五股A",
+    "away_team": "C5Braves",
+    "away_score": 2,
+    "home_score": 1,
+    "home_team": "C6Falcons",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "09:50",
+    "location": "五股B",
+    "away_team": "A8東大輪胎",
+    "away_score": 2,
+    "home_score": 11,
+    "home_team": "A4玉龍壇",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "09:50",
+    "location": "五股C",
+    "away_team": "D2馬德烈",
+    "away_score": 3,
+    "home_score": 6,
+    "home_team": "D3振發",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "10:45",
+    "location": "五股A",
+    "away_team": "J7東弋",
+    "away_score": 3,
+    "home_score": 10,
+    "home_team": "J3迅龍",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "10:45",
+    "location": "五股B",
+    "away_team": "C1五股慢壘",
+    "away_score": 7,
+    "home_score": 9,
+    "home_team": "C2迪桃",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "10:45",
+    "location": "五股C",
+    "away_team": "K1Hooters",
+    "away_score": 5,
+    "home_score": 2,
+    "home_team": "K2白鷺鷥",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "11:40",
+    "location": "五股A",
+    "away_team": "J3迅龍",
+    "away_score": 10,
+    "home_score": 6,
+    "home_team": "J5HIT",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "11:40",
+    "location": "五股B",
+    "away_team": "C2迪桃",
+    "away_score": 1,
+    "home_score": 6,
+    "home_team": "C3豐泰餐椅",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "11:40",
+    "location": "五股C",
+    "away_team": "K3金安",
+    "away_score": 0,
+    "home_score": 13,
+    "home_team": "K1Hooters",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "12:35",
+    "location": "五股A",
+    "away_team": "J5HIT",
+    "away_score": 9,
+    "home_score": 10,
+    "home_team": "J7東弋",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "12:35",
+    "location": "五股B",
+    "away_team": "C3豐泰餐椅",
+    "away_score": 0,
+    "home_score": 15,
+    "home_team": "C1五股慢壘",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "12:35",
+    "location": "五股C",
+    "away_team": "K2白鷺鷥",
+    "away_score": 3,
+    "home_score": 7,
+    "home_team": "K3金安",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "13:30",
+    "location": "五股A",
+    "away_team": "J3迅龍",
+    "away_score": 13,
+    "home_score": 2,
+    "home_team": "J8永岳",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "13:30",
+    "location": "五股B",
+    "away_team": "D9友尚",
+    "away_score": 10,
+    "home_score": 13,
+    "home_team": "D7佳世達",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "13:30",
+    "location": "五股C",
+    "away_team": "K4威峰營造",
+    "away_score": 10,
+    "home_score": 0,
+    "home_team": "K5四零四科技",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:25",
+    "location": "五股A",
+    "away_team": "J4新板獅子會",
+    "away_score": 20,
+    "home_score": 3,
+    "home_team": "J3迅龍",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:25",
+    "location": "五股B",
+    "away_team": "D7佳世達",
+    "away_score": 9,
+    "home_score": 5,
+    "home_team": "D8吉鴻",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "14:25",
+    "location": "五股C",
+    "away_team": "K6燕聲52ers",
+    "away_score": 4,
+    "home_score": 18,
+    "home_team": "K4威峰營造",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "15:20",
+    "location": "五股A",
+    "away_team": "J8永岳",
+    "away_score": 0,
+    "home_score": 10,
+    "home_team": "J4新板獅子會",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "15:20",
+    "location": "五股B",
+    "away_team": "D8吉鴻",
+    "away_score": 6,
+    "home_score": 2,
+    "home_team": "D9友尚",
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-08",
+    "time": "15:20",
+    "location": "五股C",
+    "away_team": "K5四零四科技",
+    "away_score": 0,
+    "home_score": 10,
+    "home_team": "K6燕聲52ers",
     "status": "normal",
     "note": null
   },
@@ -3151,7 +3268,7 @@
     "away_team": "F1維德骨科",
     "home_team": "F9高鼎",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3160,7 +3277,7 @@
     "away_team": "L9池和堂",
     "home_team": "L4太陽",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3169,7 +3286,7 @@
     "away_team": "K1Hooters",
     "home_team": "K8威樂",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3178,7 +3295,7 @@
     "away_team": "F5倍力",
     "home_team": "F1維德骨科",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3187,7 +3304,7 @@
     "away_team": "L2Playsport",
     "home_team": "L9池和堂",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3196,7 +3313,7 @@
     "away_team": "K8威樂",
     "home_team": "K6燕聲52ers",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3205,7 +3322,7 @@
     "away_team": "F9高鼎",
     "home_team": "F5倍力",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3214,7 +3331,7 @@
     "away_team": "L4太陽",
     "home_team": "L2Playsport",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3223,7 +3340,7 @@
     "away_team": "K6燕聲52ers",
     "home_team": "K1Hooters",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3232,7 +3349,7 @@
     "away_team": "F2泓陞自動化",
     "home_team": "F6BrotherZ",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3241,7 +3358,7 @@
     "away_team": "L7鉅登",
     "home_team": "L3藍谷",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3250,7 +3367,7 @@
     "away_team": "K9MCUBA",
     "home_team": "K4威峰營造",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3259,7 +3376,7 @@
     "away_team": "F7馬里斯",
     "home_team": "F2泓陞自動化",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3268,7 +3385,7 @@
     "away_team": "L3藍谷",
     "home_team": "L5夯DEEP",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3277,7 +3394,7 @@
     "away_team": "K2白鷺鷥",
     "home_team": "K9MCUBA",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3286,7 +3403,7 @@
     "away_team": "F6BrotherZ",
     "home_team": "F7馬里斯",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3295,7 +3412,7 @@
     "away_team": "L5夯DEEP",
     "home_team": "L7鉅登",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3304,7 +3421,7 @@
     "away_team": "K4威峰營造",
     "home_team": "K2白鷺鷥",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3313,16 +3430,16 @@
     "away_team": "G9蘆洲慢壘",
     "home_team": "G7翔鷹",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
     "time": "13:30",
     "location": "五股B",
-    "away_team": "I4Swfit Dragon",
+    "away_team": "I4Swift Dragon",
     "home_team": "I3STARS",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3331,7 +3448,7 @@
     "away_team": "I2山寨",
     "home_team": "I6網龍",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3340,16 +3457,16 @@
     "away_team": "G7翔鷹",
     "home_team": "G8MONKEYS",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
     "time": "14:25",
     "location": "五股B",
     "away_team": "I8士筌實業",
-    "home_team": "I4Swfit Dragon",
+    "home_team": "I4Swift Dragon",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3358,7 +3475,7 @@
     "away_team": "I7KARASUMI",
     "home_team": "I2山寨",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3367,7 +3484,7 @@
     "away_team": "G8MONKEYS",
     "home_team": "G9蘆洲慢壘",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3376,7 +3493,7 @@
     "away_team": "I3STARS",
     "home_team": "I8士筌實業",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-15",
@@ -3385,7 +3502,7 @@
     "away_team": "I6網龍",
     "home_team": "I7KARASUMI",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-22",
