@@ -5,6 +5,36 @@ let officialData = [];
 let isAdminMode = (window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost');
 if (isAdminMode) console.log("🛠️ 偵測到 Live Server，已解鎖管理者模式！");
 
+// ====== 新增：統一資料格式（相容舊版 home_team/away_team 與場地去空白） ======
+function normalizeScheduleData(data, regionName) {
+    const isAwayFirst = (regionName === '樹林' || regionName === '五股');
+
+    data.forEach(match => {
+        // 1. 場地名稱去空白，並將 A場地/B場地/C場地 轉為 該區A/B/C
+        if (match.location) {
+            match.location = match.location
+                .replace(/\s+/g, '')
+                .replace('A場地', `${regionName}A`)
+                .replace('B場地', `${regionName}B`)
+                .replace('C場地', `${regionName}C`);
+        }
+
+        // 2. 向下相容舊 JSON：若無 left/right，依地區舊規則自動轉為 left/right
+        if (match.left === undefined && match.right === undefined &&
+            (match.home_team !== undefined || match.away_team !== undefined)) {
+            if (isAwayFirst) {
+                match.left = match.away_team ?? null;
+                match.right = match.home_team ?? null;
+            } else {
+                match.left = match.home_team ?? null;
+                match.right = match.away_team ?? null;
+            }
+            delete match.home_team;
+            delete match.away_team;
+        }
+    });
+}
+
 // ====== 新增：下載更新後的 JSON 檔案 ======
 function downloadUpdatedJSON() {
     // 1. 先將暫存的打字修改 (Cache) 寫回 officialData 總表裡
@@ -12,8 +42,8 @@ function downloadUpdatedJSON() {
     officialData.forEach(match => {
         const matchId = `${match.date}_${match.time}_${match.location}`;
         if (cachedEdits[matchId]) {
-            if (cachedEdits[matchId].home_team !== undefined) match.home_team = cachedEdits[matchId].home_team;
-            if (cachedEdits[matchId].away_team !== undefined) match.away_team = cachedEdits[matchId].away_team;
+            if (cachedEdits[matchId].left !== undefined) match.left = cachedEdits[matchId].left;
+            if (cachedEdits[matchId].right !== undefined) match.right = cachedEdits[matchId].right;
             if (cachedEdits[matchId].note !== undefined) match.note = cachedEdits[matchId].note;
         }
     });
@@ -142,11 +172,11 @@ function swapTeamData(matchId1, field1, matchId2, field2) {
 
     // ====== 新增：如果來源或目標是空白格子（找不到資料），自動建立空賽程 ======
     if (idx1 === -1) {
-        officialData.push({ date: date1, time: time1, location: loc1, home_team: "", away_team: "", status: "normal" });
+        officialData.push({ date: date1, time: time1, location: loc1, left: "", right: "", status: "normal", note: null });
         idx1 = officialData.length - 1;
     }
     if (idx2 === -1) {
-        officialData.push({ date: date2, time: time2, location: loc2, home_team: "", away_team: "", status: "normal" });
+        officialData.push({ date: date2, time: time2, location: loc2, left: "", right: "", status: "normal", note: null });
         idx2 = officialData.length - 1;
     }
     // ======================================================================
@@ -292,8 +322,7 @@ async function initSystem() {
         if (!jsonResponse.ok) throw new Error(`無法讀取 ${targetJSON}`);
         officialData = await jsonResponse.json();
 
-        // ================= 新增：統一場地名稱格式 =================
-        // 將 JSON 中原有的 "A場地"、"B場地" 自動轉換為 "該區A"、"該區B" (如：新莊A)
+        // ================= 新增：統一場地名稱與左右欄位格式 =================
         let currentRegion = "未知";
         if (typeof DATA_URL !== 'undefined') {
             if (DATA_URL.includes('xinzhuang')) currentRegion = '新莊';
@@ -302,14 +331,8 @@ async function initSystem() {
             else if (DATA_URL.includes('wugu')) currentRegion = '五股';
         }
 
-        officialData.forEach(match => {
-            if (match.location) {
-                match.location = match.location.replace('A場地', `${currentRegion}A`)
-                    .replace('B場地', `${currentRegion}B`)
-                    .replace('C場地', `${currentRegion}C`);
-            }
-        });
-        // ========================================================
+        normalizeScheduleData(officialData, currentRegion);
+        // ====================================================================
 
         // ================= 新增：自動過濾重複的賽程 =================
         const uniqueMatches = new Map();
@@ -362,8 +385,8 @@ async function initSystem() {
         const teamsSet = new Set();
         officialData.forEach(m => {
             if (m.status !== 'rain_backup') {
-                if (m.home_team) teamsSet.add(m.home_team);
-                if (m.away_team) teamsSet.add(m.away_team);
+                if (m.left) teamsSet.add(m.left);
+                if (m.right) teamsSet.add(m.right);
             }
         });
         const allTeams = Array.from(teamsSet).sort();
@@ -1093,50 +1116,38 @@ function drawDateTable(selectedDate) {
                 const matchId = `${match.date}_${match.time}_${match.location}`;
                 const cachedMatch = cachedEdits[matchId] || {};
 
-                if (!match.home_team && !match.away_team) {
-                    const displayNote = cachedMatch.note !== undefined ? cachedMatch.note : (match.note || '');
-                    rowHTML += `<td colspan="2" class="editable-cell" contenteditable="false" style="outline: none; transition: background-color 0.2s; ${borderStyle}" onblur="saveEdit('${matchId}', 'note', this.innerText)" title="點擊編輯按鈕後可修改">${displayNote}</td>`;
+                const displayLeft = cachedMatch.left !== undefined ? cachedMatch.left : (match.left || '');
+                const displayRight = cachedMatch.right !== undefined ? cachedMatch.right : (match.right || '');
+                const displayNote = cachedMatch.note !== undefined ? cachedMatch.note : (match.note || '');
+
+                // 僅在「無隊伍」且「有備註文字（如 ..........）」時，合併兩格置中顯示
+                if (!displayLeft && !displayRight && displayNote) {
+                    rowHTML += `<td colspan="2" class="editable-cell" contenteditable="false" style="text-align: center; outline: none; transition: background-color 0.2s; ${borderStyle}" onblur="saveEdit('${matchId}', 'note', this.innerText)" title="點擊編輯按鈕後可修改">${displayNote}</td>`;
                 } else {
-                    const displayHome = cachedMatch.home_team !== undefined ? cachedMatch.home_team : (match.home_team || '');
-                    const displayAway = cachedMatch.away_team !== undefined ? cachedMatch.away_team : (match.away_team || '');
+                    // 正常賽事，或完全空白時段（無隊伍且無備註）皆繪製左右兩格，保留中間隔線與編輯/拖曳功能
+                    const leftHTML = formatTeamName(displayLeft);
+                    const rightHTML = formatTeamName(displayRight);
 
-                    const homeHTML = formatTeamName(displayHome);
-                    const awayHTML = formatTeamName(displayAway);
-
-                    // 先取得備註內容，用來判斷是否要啟動防護罩(安全距離)
-                    const mNote = cachedMatch.note !== undefined ? cachedMatch.note : (match.note || '');
-
-                    const isAwayFirst = document.title.includes('樹林') || document.title.includes('五股');
-
-                    // 【修改】動態設定內距。如果有備註，左邊格子右側留 24px，右邊格子左側留 24px 避免文字重疊
-                    const leftPadding = mNote ? "5px 24px 5px 5px" : "5px";
-                    const rightPadding = mNote ? "5px 5px 5px 24px" : "5px";
+                    // 動態設定內距：若有備註，左格右側與右格左側各留 24px 避免文字重疊
+                    const leftPadding = displayNote ? "5px 24px 5px 5px" : "5px";
+                    const rightPadding = displayNote ? "5px 5px 5px 24px" : "5px";
 
                     const leftTeamStyle = `outline: none; vertical-align: middle; padding: ${leftPadding}; transition: background-color 0.2s; position: relative;`;
                     const rightTeamStyle = `outline: none; vertical-align: middle; padding: ${rightPadding}; transition: background-color 0.2s; ${borderStyle}`;
 
-                    let leftHTML = isAwayFirst ? awayHTML : homeHTML;
-                    let rightHTML = isAwayFirst ? homeHTML : awayHTML;
-                    let leftField = isAwayFirst ? 'away_team' : 'home_team';
-                    let rightField = isAwayFirst ? 'home_team' : 'away_team';
+                    const noteBadge = displayNote ? `<div contenteditable="false" style="position: absolute; right: 0; top: 50%; transform: translate(50%, -50%); color: #c0392b; font-size: 0.75rem; font-weight: bold; background: white; padding: 1px 2px; border-radius: 4px; z-index: 5; white-space: nowrap; box-shadow: 0 0 3px rgba(0,0,0,0.1); pointer-events: none;">${displayNote}</div>` : '';
 
-                    // 💡 【重要修復】：補回不小心被刪除的 noteBadge 宣告
-                    const noteBadge = mNote ? `<div contenteditable="false" style="position: absolute; right: 0; top: 50%; transform: translate(50%, -50%); color: #c0392b; font-size: 0.75rem; font-weight: bold; background: white; padding: 1px 2px; border-radius: 4px; z-index: 5; white-space: nowrap; box-shadow: 0 0 3px rgba(0,0,0,0.1); pointer-events: none;">${mNote}</div>` : '';
-
-                    // ====== 新增：加入 Drag & Drop 標籤與判斷 ======
                     const dragClass = isAdminMode ? " draggable-cell" : "";
-                    
-                    // 【修改】預設為 draggable="false"，必須等點擊「編輯」按鈕後才由系統開啟為 true
-                    const dragAttrLeft = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${matchId}', '${leftField}')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${matchId}', '${leftField}')" ondragend="handleDragEnd(event)"` : "";
-                    
-                    const dragAttrRight = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${matchId}', '${rightField}')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${matchId}', '${rightField}')" ondragend="handleDragEnd(event)"` : "";
 
-                    const tdLeft = `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrLeft} style="${leftTeamStyle}" onblur="saveEdit('${matchId}', '${leftField}', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可修改">${leftHTML}${noteBadge}</td>`;
-                    
-                    const tdRight = `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrRight} style="${rightTeamStyle}" onblur="saveEdit('${matchId}', '${rightField}', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可修改">${rightHTML}</td>`;
+                    const dragAttrLeft = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${matchId}', 'left')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${matchId}', 'left')" ondragend="handleDragEnd(event)"` : "";
+
+                    const dragAttrRight = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${matchId}', 'right')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${matchId}', 'right')" ondragend="handleDragEnd(event)"` : "";
+
+                    const tdLeft = `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrLeft} style="${leftTeamStyle}" onblur="saveEdit('${matchId}', 'left', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可修改">${leftHTML}${noteBadge}</td>`;
+
+                    const tdRight = `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrRight} style="${rightTeamStyle}" onblur="saveEdit('${matchId}', 'right', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可修改">${rightHTML}</td>`;
 
                     rowHTML += tdLeft + tdRight;
-                    // ============================================
                 }
             } else {
                 // 這個時段沒有正常賽程。檢查該場地今天是否有「雨備日」註記
@@ -1160,27 +1171,19 @@ function drawDateTable(selectedDate) {
                     // 標記該場地已經產生雨備
                     rainBackupRendered[loc] = true;
                 } else {
-                    // ====== 修改：讓空白格子也能接收拖曳與打字編輯 ======
-                    // 動態組裝虛擬的 matchId
+                    // ====== 修改：讓空白格子也能接收拖曳與打字編輯（固定 left / right） ======
                     const emptyMatchId = `${selectedDate}_${time}_${loc}`;
-                    // 根據地區判斷左右欄位是對應主隊還是客隊
-                    const isAwayFirst = document.title.includes('樹林') || document.title.includes('五股');
-                    const emptyLeftField = isAwayFirst ? 'away_team' : 'home_team';
-                    const emptyRightField = isAwayFirst ? 'home_team' : 'away_team';
-
                     const dragClass = isAdminMode ? " draggable-cell" : "";
-                    
-                    // 綁定左側空白格的拖曳與編輯屬性
-                    const dragAttrLeftEmpty = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${emptyMatchId}', '${emptyLeftField}')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${emptyMatchId}', '${emptyLeftField}')" ondragend="handleDragEnd(event)"` : "";
+
+                    const dragAttrLeftEmpty = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${emptyMatchId}', 'left')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${emptyMatchId}', 'left')" ondragend="handleDragEnd(event)"` : "";
                     const leftTeamStyle = `outline: none; vertical-align: middle; padding: 5px; transition: background-color 0.2s;`;
-                    
-                    // 綁定右側空白格的拖曳與編輯屬性
-                    const dragAttrRightEmpty = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${emptyMatchId}', '${emptyRightField}')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${emptyMatchId}', '${emptyRightField}')" ondragend="handleDragEnd(event)"` : "";
+
+                    const dragAttrRightEmpty = isAdminMode ? `draggable="false" ondragstart="handleDragStart(event, '${emptyMatchId}', 'right')" ondragover="handleDragOver(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)" ondrop="handleDrop(event, '${emptyMatchId}', 'right')" ondragend="handleDragEnd(event)"` : "";
                     const rightTeamStyle = `outline: none; vertical-align: middle; padding: 5px; transition: background-color 0.2s; ${borderStyle}`;
 
-                    rowHTML += `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrLeftEmpty} style="${leftTeamStyle}" onblur="saveEdit('${emptyMatchId}', '${emptyLeftField}', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可輸入或拖曳隊伍"></td>`;
-                    rowHTML += `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrRightEmpty} style="${rightTeamStyle}" onblur="saveEdit('${emptyMatchId}', '${emptyRightField}', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可輸入或拖曳隊伍"></td>`;
-                    // =======================================================
+                    rowHTML += `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrLeftEmpty} style="${leftTeamStyle}" onblur="saveEdit('${emptyMatchId}', 'left', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可輸入或拖曳隊伍"></td>`;
+                    rowHTML += `<td class="editable-cell${dragClass}" contenteditable="false" ${dragAttrRightEmpty} style="${rightTeamStyle}" onblur="saveEdit('${emptyMatchId}', 'right', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可輸入或拖曳隊伍"></td>`;
+                    // =========================================================================
                 }
             }
         });
@@ -1274,10 +1277,9 @@ function createMatchCard(match, headerType) {
         ? `<span class="clickable-tag" onclick="alert('場地：${match.location}')">📍 ${match.location}</span>`
         : `<span class="clickable-tag" onclick="alert('日期：${match.date}')">📅 ${match.date}</span>`;
 
-    // 【自動判斷】根據地區決定誰在左邊、誰在右邊
-    const isAwayFirst = document.title.includes('樹林') || document.title.includes('五股');
-    const leftTeam = isAwayFirst ? match.away_team : match.home_team;
-    const rightTeam = isAwayFirst ? match.home_team : match.away_team;
+    // 一律依照圖片視覺左右顯示
+    const leftTeam = match.left || '';
+    const rightTeam = match.right || '';
 
     if (match.status === 'rain_backup') {
         card.innerHTML = `
@@ -1370,14 +1372,9 @@ async function renderSearchResult(keyword, forceAllRegions = false, sortMode = '
                     if (res.ok) {
                         const data = await res.json();
                         const regionName = file.split('_')[0].replace('sanchong', '三重').replace('shulin', '樹林').replace('wugu', '五股').replace('xinzhuang', '新莊');
+                        normalizeScheduleData(data, regionName);
                         data.forEach(m => {
                             m.region = regionName;
-                            // 【新增】跨區載入時，同步將所有區域的 A場地/B場地 替換為統一格式
-                            if (m.location) {
-                                m.location = m.location.replace('A場地', `${regionName}A`)
-                                    .replace('B場地', `${regionName}B`)
-                                    .replace('C場地', `${regionName}C`);
-                            }
                         });
                         rawAllData.push(...data);
                     }
@@ -1403,11 +1400,11 @@ async function renderSearchResult(keyword, forceAllRegions = false, sortMode = '
 
     // 開始過濾資料
     let results = sourceData.filter(match => {
-        const cleanHome = match.home_team ? match.home_team.replace(/^[A-Z]\d{1,2}/, '') : '';
-        const cleanAway = match.away_team ? match.away_team.replace(/^[A-Z]\d{1,2}/, '') : '';
+        const cleanLeft = match.left ? match.left.replace(/^[A-Z]\d{1,2}/, '') : '';
+        const cleanRight = match.right ? match.right.replace(/^[A-Z]\d{1,2}/, '') : '';
         const noteMatch = match.note ? match.note.includes(keyword) : false;
-        return (match.home_team === keyword) || (cleanHome === keyword) ||
-            (match.away_team === keyword) || (cleanAway === keyword) || noteMatch;
+        return (match.left === keyword) || (cleanLeft === keyword) ||
+            (match.right === keyword) || (cleanRight === keyword) || noteMatch;
     });
 
     // ================= 新增：全區資料排序邏輯 =================
@@ -1505,28 +1502,26 @@ async function renderSearchResult(keyword, forceAllRegions = false, sortMode = '
             let opponentStr = "";
             let opponentField = "";
 
-            // 修改：搜尋結果中若遇到雨備或無主客隊的註記賽程，正常顯示於對手欄位
-            if (match.status === 'rain_backup' || (!match.home_team && !match.away_team)) {
+            // 修改：搜尋結果中若遇到雨備或無隊伍的註記賽程，正常顯示於對手欄位
+            if (match.status === 'rain_backup' || (!match.left && !match.right)) {
                 opponentStr = cachedMatch.note !== undefined ? cachedMatch.note : (match.note || "");
                 const textStyle = (match.status === 'rain_backup') ? "color: #c0392b; font-weight: bold; letter-spacing: 2px;" : "";
 
                 tr.innerHTML += `<td class="editable-cell" contenteditable="false" title="點擊編輯按鈕後可修改">${match.time}</td>`;
                 tr.innerHTML += `<td class="editable-cell" contenteditable="false" style="outline:none; transition: background-color 0.2s; ${textStyle}" onblur="saveEdit('${matchId}', 'note', this.innerText)" title="點擊編輯按鈕後可修改">${opponentStr}</td>`;
             } else {
-                const displayHome = cachedMatch.home_team !== undefined ? cachedMatch.home_team : match.home_team;
-                const displayAway = cachedMatch.away_team !== undefined ? cachedMatch.away_team : match.away_team;
+                const displayLeft = cachedMatch.left !== undefined ? cachedMatch.left : match.left;
+                const displayRight = cachedMatch.right !== undefined ? cachedMatch.right : match.right;
 
-                let cleanHomeForOpponent = displayHome ? displayHome.replace(/^[A-Z]\d{1,2}/, '') : '';
-                let isHome = (displayHome === keyword || cleanHomeForOpponent === keyword);
+                let cleanLeftForOpponent = displayLeft ? displayLeft.replace(/^[A-Z]\d{1,2}/, '') : '';
+                let isLeft = (displayLeft === keyword || cleanLeftForOpponent === keyword);
 
-                opponentStr = isHome ? displayAway : displayHome;
+                opponentStr = isLeft ? displayRight : displayLeft;
                 if (!opponentStr) opponentStr = "未知";
 
-                opponentField = isHome ? 'away_team' : 'home_team';
+                opponentField = isLeft ? 'right' : 'left';
 
                 tr.innerHTML += `<td class="editable-cell" contenteditable="false" title="點擊編輯按鈕後可修改">${match.time}</td>`;
-                // 【修改】：在 style 中加入 font-size: 1.15rem 與 font-weight: bold，讓單隊賽程的對手名稱更顯眼易讀
-                // 【修改】：移除無效的 style，改由 formatTeamName(opponentStr, true) 參數控制放大
                 tr.innerHTML += `<td class="editable-cell" contenteditable="false" style="outline:none; vertical-align: middle; padding: 6px 4px; transition: background-color 0.2s;" onblur="saveEdit('${matchId}', '${opponentField}', this.innerText.replace(/\\r?\\n/g, ''))" title="點擊編輯按鈕後可修改">${formatTeamName(opponentStr, true)}</td>`;
             }
 
@@ -1705,7 +1700,7 @@ function renderStats() {
     const teamStats = {};
     officialData.forEach(match => {
         if (match.status !== 'rain_backup') {
-            const teams = [match.home_team, match.away_team];
+            const teams = [match.left, match.right];
             teams.forEach(team => {
                 if (team && team !== "未知") {
                     // 先清掉開頭的組別代號
@@ -1952,7 +1947,7 @@ function renderAdvancementSetup() {
     const realTeams = new Set();
     officialData.forEach(match => {
         if (match.status !== 'rain_backup') {
-            [match.home_team, match.away_team].forEach(team => {
+            [match.left, match.right].forEach(team => {
                 if (team && team !== "未知") {
                     const cleanTeam = team.replace(/^[A-Z]\d{1,2}/, '').replace(/^\d+[\.．、\s]+/, '').trim();
 
@@ -1976,11 +1971,11 @@ function renderAdvancementSetup() {
     officialData.forEach(match => {
         if (match.status !== 'rain_backup') {
             // 只要符合 ignoreKeywords 或是 長春代號 格式，就判定為待定
-            const homeTBD = ignoreKeywords.some(kw => (match.home_team || '').includes(kw)) || /^長春[\d\.]/.test(match.home_team || '');
-            const awayTBD = ignoreKeywords.some(kw => (match.away_team || '').includes(kw)) || /^長春[\d\.]/.test(match.away_team || '');
+            const leftTBD = ignoreKeywords.some(kw => (match.left || '').includes(kw)) || /^長春[\d\.]/.test(match.left || '');
+            const rightTBD = ignoreKeywords.some(kw => (match.right || '').includes(kw)) || /^長春[\d\.]/.test(match.right || '');
 
-            if (homeTBD || awayTBD) {
-                tbdMatches.push({ match, homeTBD, awayTBD });
+            if (leftTBD || rightTBD) {
+                tbdMatches.push({ match, leftTBD, rightTBD });
             }
         }
     });
@@ -1997,13 +1992,13 @@ function renderAdvancementSetup() {
         html += `<div style="text-align:center; padding: 20px; color: #27ae60; font-weight: bold; font-size: 1.1rem;">目前系統中沒有任何待定賽程！</div>`;
     } else {
         html += `<div style="display:flex; flex-direction:column; gap:15px;">`;
-        tbdMatches.forEach(({ match, homeTBD, awayTBD }) => {
+        tbdMatches.forEach(({ match, leftTBD, rightTBD }) => {
             const matchId = `${match.date}_${match.time}_${match.location}`;
             const cachedMatch = cachedEdits[matchId] || {};
 
             // 如果已經有暫存，就顯示暫存的隊伍；否則顯示原始代號
-            const currentHome = cachedMatch.home_team !== undefined ? cachedMatch.home_team : match.home_team;
-            const currentAway = cachedMatch.away_team !== undefined ? cachedMatch.away_team : match.away_team;
+            const currentLeft = cachedMatch.left !== undefined ? cachedMatch.left : match.left;
+            const currentRight = cachedMatch.right !== undefined ? cachedMatch.right : match.right;
 
             html += `<div style="border: 1px solid #e0e6ed; border-radius: 8px; padding: 15px; background-color: #f8f9fa;">`;
             html += `<div style="font-size: 1rem; font-weight: bold; color: #34495e; margin-bottom: 10px; text-align: center;">📅 ${match.date} &nbsp;|&nbsp; ⏰ ${match.time} &nbsp;|&nbsp; 📍 ${match.location}</div>`;
@@ -2031,18 +2026,10 @@ function renderAdvancementSetup() {
                 return selectHtml;
             };
 
-            // 【自動判斷】根據地區組合下拉選單的順序
-            if (document.title.includes('樹林') || document.title.includes('五股')) {
-                // 樹林、五股：客隊(away)在左
-                html += buildSelect('away_team', match.away_team, currentAway, awayTBD);
-                html += `<div style="font-weight:bold; color:#e74c3c; font-size:1.1rem;">VS</div>`;
-                html += buildSelect('home_team', match.home_team, currentHome, homeTBD);
-            } else {
-                // 三重、新莊：主隊(home)在左
-                html += buildSelect('home_team', match.home_team, currentHome, homeTBD);
-                html += `<div style="font-weight:bold; color:#e74c3c; font-size:1.1rem;">VS</div>`;
-                html += buildSelect('away_team', match.away_team, currentAway, awayTBD);
-            }
+            // 一律依照圖片視覺左右順序顯示
+            html += buildSelect('left', match.left, currentLeft, leftTBD);
+            html += `<div style="font-weight:bold; color:#e74c3c; font-size:1.1rem;">VS</div>`;
+            html += buildSelect('right', match.right, currentRight, rightTBD);
 
             html += `</div></div>`;
         });
