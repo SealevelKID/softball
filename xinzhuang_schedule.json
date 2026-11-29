@@ -1923,161 +1923,132 @@
     "date": "2026-11-22",
     "time": "08:00",
     "location": "新莊A",
-    "away_team": null,
-    "home_team": null,
+    "away_team": "北方之鷹",
+    "home_team": "銘佳工程行",
+    "away_score": 9,
+    "home_score": 6,
     "status": "normal",
-    "note": "A組季後賽"
+    "note": null,
+    "daily_note": "11/29更動"
   },
   {
     "date": "2026-11-22",
     "time": "08:00",
     "location": "新莊B",
-    "away_team": null,
-    "home_team": null,
-    "status": "normal",
-    "note": "A組季後賽"
-  },
-  {
-    "date": "2026-11-22",
-    "time": "08:55",
-    "location": "新莊A",
-    "away_team": "亞",
-    "home_team": "冠",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-22",
-    "time": "08:55",
-    "location": "新莊B",
-    "away_team": "殿",
-    "home_team": "季",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-22",
-    "time": "09:50",
-    "location": "新莊A",
-    "away_team": null,
-    "home_team": null,
-    "status": "normal",
-    "note": "C組季後賽"
-  },
-  {
-    "date": "2026-11-22",
-    "time": "09:50",
-    "location": "新莊B",
-    "away_team": null,
-    "home_team": null,
-    "status": "normal",
-    "note": "C組季後賽"
-  },
-  {
-    "date": "2026-11-22",
-    "time": "10:45",
-    "location": "新莊A",
-    "away_team": "亞",
-    "home_team": "冠",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-22",
-    "time": "10:45",
-    "location": "新莊B",
-    "away_team": "殿",
-    "home_team": "季",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-22",
-    "time": "11:40",
-    "location": "新莊A",
-    "away_team": null,
-    "home_team": null,
-    "status": "normal",
-    "note": "D組季後賽"
-  },
-  {
-    "date": "2026-11-22",
-    "time": "11:40",
-    "location": "新莊B",
-    "away_team": null,
-    "home_team": null,
-    "status": "normal",
-    "note": "D組季後賽"
-  },
-  {
-    "date": "2026-11-22",
-    "time": "12:35",
-    "location": "新莊A",
-    "away_team": "亞",
-    "home_team": "冠",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-22",
-    "time": "12:35",
-    "location": "新莊B",
-    "away_team": "殿",
-    "home_team": "季",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-22",
-    "time": "13:30",
-    "location": "新莊A",
     "away_team": "黑狗",
     "home_team": "綠攝影像",
+    "away_score": 6,
+    "home_score": 7,
     "status": "normal",
-    "note": "7/19"
+    "note": null
   },
   {
     "date": "2026-11-22",
-    "time": "13:30",
-    "location": "新莊B",
-    "away_team": "吉飛達",
-    "home_team": "銘佳工程",
-    "status": "normal",
-    "note": "7/19"
-  },
-  {
-    "date": "2026-11-22",
-    "time": "14:25",
+    "time": "08:55",
     "location": "新莊A",
+    "away_team": "蛇王",
+    "home_team": "北方之鷹",
+    "away_score": 14,
+    "home_score": 8,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-22",
+    "time": "08:55",
+    "location": "新莊B",
     "away_team": "太陽",
     "home_team": "黑狗",
+    "away_score": 8,
+    "home_score": 5,
     "status": "normal",
     "note": null
   },
   {
     "date": "2026-11-22",
-    "time": "14:25",
-    "location": "新莊B",
-    "away_team": "布瑞特",
-    "home_team": "吉飛達",
-    "status": "normal",
-    "note": null
-  },
-  {
-    "date": "2026-11-22",
-    "time": "15:20",
+    "time": "09:50",
     "location": "新莊A",
+    "away_team": "銘佳工程行",
+    "home_team": "蛇王",
+    "away_score": 1,
+    "home_score": 16,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-22",
+    "time": "09:50",
+    "location": "新莊B",
     "away_team": "綠攝影像",
     "home_team": "太陽",
+    "away_score": 8,
+    "home_score": 10,
     "status": "normal",
     "note": null
   },
   {
     "date": "2026-11-22",
-    "time": "15:20",
+    "time": "10:45",
+    "location": "新莊A",
+    "away_team": "千紅",
+    "home_team": "海盜",
+    "away_score": 11,
+    "home_score": 13,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-22",
+    "time": "10:45",
     "location": "新莊B",
-    "away_team": "銘佳工程",
-    "home_team": "布瑞特",
+    "away_team": "世昌鋼模(翔鷹)",
+    "home_team": "裕翔",
+    "away_score": 2,
+    "home_score": 1,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-22",
+    "time": "11:40",
+    "location": "新莊A",
+    "away_team": "班超工程",
+    "home_team": "千紅",
+    "away_score": 10,
+    "home_score": 0,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-22",
+    "time": "11:40",
+    "location": "新莊B",
+    "away_team": "精洲室內裝修B",
+    "home_team": "世昌鋼模(翔鷹)",
+    "away_score": 8,
+    "home_score": 4,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-22",
+    "time": "12:35",
+    "location": "新莊A",
+    "away_team": "海盜",
+    "home_team": "班超工程",
+    "away_score": 0,
+    "home_score": 10,
+    "status": "normal",
+    "note": null
+  },
+  {
+    "date": "2026-11-22",
+    "time": "12:35",
+    "location": "新莊B",
+    "away_team": "裕翔",
+    "home_team": "精洲室內裝修B",
+    "away_score": 14,
+    "home_score": 5,
     "status": "normal",
     "note": null
   },
@@ -2089,14 +2060,14 @@
     "home_team": "吉飛達",
     "status": "normal",
     "note": "",
-    "daily_note": "春季季後賽(補6/14)"
+    "daily_note": "補6/14春 季後賽"
   },
   {
     "date": "2026-11-29",
     "time": "08:00",
     "location": "新莊B",
     "away_team": "銘佳工程",
-    "home_team": "蛇王 德洛伊浪",
+    "home_team": "蛇王德洛伊浪",
     "status": "normal",
     "note": ""
   },
@@ -2107,7 +2078,7 @@
     "away_team": "亞",
     "home_team": "冠",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2116,7 +2087,7 @@
     "away_team": "殿",
     "home_team": "季",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2125,7 +2096,7 @@
     "away_team": "軾銓公寓",
     "home_team": "兆曜光能",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2134,7 +2105,7 @@
     "away_team": "爆癡",
     "home_team": "高林運動",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2143,7 +2114,7 @@
     "away_team": "亞",
     "home_team": "冠",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2152,16 +2123,16 @@
     "away_team": "殿",
     "home_team": "季",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
     "time": "11:40",
     "location": "新莊A",
     "away_team": "靠嘴巴打球",
-    "home_team": "中華電信 白",
+    "home_team": "中華電信白",
     "status": "normal",
-    "note": "7/19"
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2170,7 +2141,7 @@
     "away_team": "擊敗人",
     "home_team": "國都壘球社",
     "status": "normal",
-    "note": "7/19"
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2179,7 +2150,7 @@
     "away_team": "人民公僕 B",
     "home_team": "靠嘴巴打球",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2188,16 +2159,16 @@
     "away_team": "獵狐",
     "home_team": "擊敗人",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
     "time": "13:30",
     "location": "新莊A",
-    "away_team": "中華電信 白",
+    "away_team": "中華電信白",
     "home_team": "人民公僕 B",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-11-29",
@@ -2206,7 +2177,7 @@
     "away_team": "國都壘球社",
     "home_team": "獵狐",
     "status": "normal",
-    "note": null
+    "note": ""
   },
   {
     "date": "2026-12-06",
